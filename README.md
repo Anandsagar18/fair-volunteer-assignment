@@ -1,9 +1,8 @@
 # Multi-Objective Volunteer Assignment in Emergency Response
 
-**Paper:** "A Multi-Objective Stochastic Model for Fair Volunteer Assignment in Emergency Response: An Evolutionary Algorithm Solution"  
-**Venue:** FACEIT-2026, NIT Warangal — Springer LNNS (SCOPUS indexed)  
-**Authors:** Anandsagar Gaikwad, Abhinav Pratap Rai, Aditya Kumar, Akash Yadav  
-**Affiliation:** Department of Computer Science and Engineering, Rajiv Gandhi Institute of Petroleum Technology, Amethi, Uttar Pradesh 229304, India
+**Paper:** "A Multi-Objective Stochastic Model for Fair Volunteer Assignment in Emergency Response: An Evolutionary Algorithm Solution"    
+**Authors:** Anandsagar Gaikwad, Abhinav Pratap Rai, Aditya Kumar, Akash Yadav, Sumit Mishra 
+**Affiliation:** Department of Computer Science and Engineering, Rajiv Gandhi Institute of Petroleum Technology, Amethi, Uttar Pradesh 229304, India and Department of Computer Science and Engineering NIT Waranagal
 
 ---
 
